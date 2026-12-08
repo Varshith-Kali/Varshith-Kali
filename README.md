@@ -16,7 +16,7 @@ AI Security Analyst building the security layer for AI agents, LLM applications,
 
 [![Kestra Contributor](https://img.shields.io/badge/17%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FE)](https://github.com/search?q=org:kestra-io+author:Varshith-Kali+is:pr+is:merged&type=pullrequests)
 
-**115 pull requests merged** by project maintainers across 19 repositories, and **187 more open** upstream. (Counts verified against GitHub, 9 December 2026.)
+**119 pull requests merged** by project maintainers across 19 repositories, and **183 more open** upstream. (Counts verified against GitHub, 9 December 2026.)
 
 ### Merged pull requests
 
@@ -59,12 +59,16 @@ AI Security Analyst building the security layer for AI agents, LLM applications,
 | aws-cloudformation/cfn-lint | [#4862](https://github.com/aws-cloudformation/cfn-lint/pull/4862) | fix(E3530): flag NotPrincipal, group ARNs, and string "*" in role trust policies |
 | aws-cloudformation/cfn-lint | [#4869](https://github.com/aws-cloudformation/cfn-lint/pull/4869) | Check all Fn::If branches in cfnGather rules (E3601) |
 | aws-cloudformation/cfn-lint | [#4870](https://github.com/aws-cloudformation/cfn-lint/pull/4870) | Scope E3062 DBInstanceClass enum per engine |
+| aws-cloudformation/cfn-lint | [#4900](https://github.com/aws-cloudformation/cfn-lint/pull/4900) | Report undefined Condition names as E8007 |
+| aws-cloudformation/cfn-lint | [#4904](https://github.com/aws-cloudformation/cfn-lint/pull/4904) | Report Parameters section over the 200-parameter limit (E2010) |
+| aws-cloudformation/cfn-lint | [#4907](https://github.com/aws-cloudformation/cfn-lint/pull/4907) | Report Mappings section over the 200-mapping limit (E7010) |
 | aws-cloudformation/cfn-lint | [#4902](https://github.com/aws-cloudformation/cfn-lint/pull/4902) | fix(E3051): validate SSM Document Content given as a JSON string |
 | aws-cloudformation/cfn-lint | [#4917](https://github.com/aws-cloudformation/cfn-lint/pull/4917) | Count subscription filters per condition scenario (E2529) |
 | aws-cloudformation/cfn-lint | [#4919](https://github.com/aws-cloudformation/cfn-lint/pull/4919) | Report bad Fn::FindInMap keys in unconstrained positions (E1011) |
 | aws-cloudformation/cfn-lint | [#4920](https://github.com/aws-cloudformation/cfn-lint/pull/4920) | Skip NumCacheClusters check for cluster mode groups sized by NodeGroupConfiguration or ReplicasPerNodeGroup (E3026) |
 | aws-cloudformation/cfn-lint | [#4931](https://github.com/aws-cloudformation/cfn-lint/pull/4931) | Only mark a shortened EngineVersion prefix deprecated when no available version remains (W3690/W3691) |
 | aws-cloudformation/cfn-lint | [#5011](https://github.com/aws-cloudformation/cfn-lint/pull/5011) | Skip FindInMap key errors when the key comes from a pseudo parameter (E1011) |
+| aws-cloudformation/cfn-lint | [#5052](https://github.com/aws-cloudformation/cfn-lint/pull/5052) | Flag ConfigurationEndPoint GetAtt on cluster mode disabled replication groups (E3733) |
 | aws-cloudformation/cfn-lint | [#5070](https://github.com/aws-cloudformation/cfn-lint/pull/5070) | Flag duplicate output Export names in a template (E6103) |
 | aws-cloudformation/resource-provider-enhanced-schemas | [#80](https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pull/80) | Add KeyId format to AWS::KMS::ReplicaKey |
 | cisco-ai-defense/mcp-scanner | [#244](https://github.com/cisco-ai-defense/mcp-scanner/pull/244) | Bound wildcard gaps in coercive_injection and credential_harvesting YARA rules |
